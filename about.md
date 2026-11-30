@@ -36,7 +36,7 @@ No specific requirements, but students should have a means of creating, editing,
 4. Enrollment is first-come, first-served up to the room capacity.
 
 ## Other Pertinent Information
-The official course colors for the Voice DeCal are [Reggie](assets/images/sea-lion-wiggle.gif){: target="_blank" rel="noopener" style="color: #035ca4;"} and [larynx model](assets/images/larynxmodel.png){: target="_blank" rel="noopener" style="color: #7ab8e0;"} blue, [Trombone](https://dood.al/pinktrombone/){: target="_blank" rel="noopener" style="color: #F4A9CE;"} pink, and sometimes [Miku teal](https://www.color-hex.com/color-palette/19601){: target="_blank" rel="noopener" style="color: #137a7f;"}.
+The official course colors for the Voice DeCal are [sea lion](assets/images/sea-lion-wiggle.gif){: target="_blank" rel="noopener" style="color: #035ca4;"} and [larynx model](assets/images/larynxmodel.png){: target="_blank" rel="noopener" style="color: #7ab8e0;"} blue, [Trombone](https://dood.al/pinktrombone/){: target="_blank" rel="noopener" style="color: #F4A9CE;"} pink, and sometimes [Miku teal](https://www.color-hex.com/color-palette/19601){: target="_blank" rel="noopener" style="color: #137a7f;"}.
 
 
 ## Questions?
