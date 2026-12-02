@@ -14,7 +14,7 @@ Other:
 
 - `larynxmodel.png` — the favicon (same for every theme; set in
   `_includes/head_custom.html`).
-- `voicedecallogo_withsidetext.png` — home-page image (with the "the art and
+- `voicedecallogo_withsidetext_fixed_cropped.png` — home-page image (with the "the art and
   science of the human voice" text). Used in `index.md` with `{: .home-hero }`;
   `custom.scss` floats it next to the intro text.
 - `staff-placeholder.svg` — stand-in headshot on `staff.md`.

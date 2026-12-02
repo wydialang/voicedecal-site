@@ -5,7 +5,7 @@ description: "Welcome to The Art and Science of the Human Voice!"
 permalink: /
 ---
 
-![Voice DeCal — the art and science of the human voice](assets/images/voicedecallogo_withsidetext.png){: .home-hero }
+![Voice DeCal — the art and science of the human voice](assets/images/voicedecallogo_withsidetext_fixed_cropped.png){: .home-hero }
 
 # The Art and Science of the Human Voice
 {: .no_toc }
